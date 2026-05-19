@@ -1,0 +1,38 @@
+# ── Node ──────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Environment / Secrets ─────────────────────────────
+.env
+.env.*
+!.env.example
+*.env
+
+# ── Build outputs ─────────────────────────────────────
+dist/
+build/
+.next/
+out/
+
+# ── Logs ─────────────────────────────────────────────
+logs/
+*.log
+
+# ── OS / Editor ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Temp / scratch files ──────────────────────────────
+server/delete_loans.js
+*.tmp
+*.temp
+
+# ── Vercel ───────────────────────────────────────────
+.vercel
